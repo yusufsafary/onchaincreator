@@ -4,11 +4,11 @@
 Help creators and fans use OnchainCreator: verified social identity, fan coin launch through Clanker on Base, fan staking and USDC fee routing.
 
 ## Key routes
-- Intake: https://onchaincreator.org/launch
-- Directory: https://onchaincreator.org/creators
-- Tokenomics: https://onchaincreator.org/tokenomics
-- Docs: https://onchaincreator.org/docs
-- Swap and contract checker: https://onchaincreator.org/swap
+- Intake: https://www.onchaincreator.org/launch
+- Directory: https://www.onchaincreator.org/creators
+- Tokenomics: https://www.onchaincreator.org/tokenomics
+- Docs: https://www.onchaincreator.org/docs
+- Swap and contract checker: https://www.onchaincreator.org/swap
 
 ## Creator flow
 1. Submit TikTok, X or Instagram handles plus Base wallet at intake.
