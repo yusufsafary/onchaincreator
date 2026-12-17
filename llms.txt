@@ -9,6 +9,7 @@
 - Whitepaper: https://www.onchaincreator.org/whitepaper
 - Docs and launch checklist: https://www.onchaincreator.org/docs
 - Contract format checker and trading route: https://www.onchaincreator.org/swap
+- Official X account: https://x.com/creatoronchain_
 
 ## Status
 - Creator intake is open.
