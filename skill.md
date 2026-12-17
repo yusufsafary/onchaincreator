@@ -9,6 +9,7 @@ Help creators and fans use OnchainCreator: verified social identity, fan coin la
 - Tokenomics: https://www.onchaincreator.org/tokenomics
 - Docs: https://www.onchaincreator.org/docs
 - Swap and contract checker: https://www.onchaincreator.org/swap
+- Official X account: https://x.com/creatoronchain_
 
 ## Creator flow
 1. Submit TikTok, X or Instagram handles plus Base wallet at intake.
